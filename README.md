@@ -1,15 +1,15 @@
 # Portfolio Website
 
-A modern, responsive portfolio website built with HTML, CSS, and JavaScript.
+
 
 ## Features
 
-✨ **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
-🎨 **Modern UI** - Clean and professional design with smooth animations
-📱 **Mobile-Friendly** - Hamburger menu for mobile navigation
-⚡ **Fast Performance** - Optimized for quick loading
-🎯 **Interactive Elements** - Smooth scrolling, hover effects, and animations
-📧 **Contact Form** - Easy way for visitors to get in touch
+ **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
+ **Modern UI** - Clean and professional design with smooth animations
+ **Mobile-Friendly** - Hamburger menu for mobile navigation
+ **Fast Performance** - Optimized for quick loading
+ **Interactive Elements** - Smooth scrolling, hover effects, and animations
+ **Contact Form** - Easy way for visitors to get in touch
 
 ## Sections
 
